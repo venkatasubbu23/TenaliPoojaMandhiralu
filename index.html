@@ -1,0 +1,2947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>TenaliPoojaMandhiralu.com — 100% Teak Wood Pooja Mandhiralu from Pedharavuru</title>
+<style>
+  :root {
+    --bg: #FAF7F2;
+    --surface: #FFFFFF;
+    --surface-soft: #F3EEE6;
+    --surface-img: #F4F0E8;
+    --border: #E5DDD0;
+    --border-strong: #D4C8B6;
+    --text: #2C1E14;
+    --text-muted: #665649;
+    --text-light: #8A7A6C;
+    --teak: #6E3B1B;
+    --teak-dark: #4F2912;
+    --teak-soft: #F6ECE3;
+    --gold: #9A6B26;
+    --green: #1E6F43;
+    --green-dark: #165633;
+    --heart: #C63B3B;
+    --radius: 12px;
+    --radius-sm: 8px;
+    --shadow: 0 1px 3px rgba(44, 30, 20, 0.06);
+    --shadow-md: 0 4px 14px rgba(44, 30, 20, 0.08);
+    --header-h: 58px;
+    --bottom-nav-h: 60px;
+    --serif: 'Iowan Old Style', 'Georgia', 'Kohinoor Telugu', 'Tamil Sangam MN', serif;
+    --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Kohinoor Telugu', 'Tamil Sangam MN', 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 12px);
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.55;
+    padding-bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px));
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  /* ================= HEADER & NAVIGATION (MOBILE-FIRST) ================= */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    height: var(--header-h);
+    background: rgba(250, 247, 242, 0.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .brand {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .brand-name {
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--teak-dark);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .desktop-nav a {
+    padding: 7px 9px;
+    border-radius: var(--radius-sm);
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--text-muted);
+    white-space: nowrap;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  .desktop-nav a:hover,
+  .desktop-nav a.active {
+    background: var(--teak-soft);
+    color: var(--teak-dark);
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .lang-select {
+    height: 36px;
+    padding: 0 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--teak-dark);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 92px;
+  }
+
+  .shortlist-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 36px;
+    padding: 0 10px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    color: var(--text);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .shortlist-btn .count {
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background: var(--teak);
+    color: #fff;
+    font-size: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .menu-toggle {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  /* Mobile slide-down menu */
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-md);
+    z-index: 88;
+    padding: 12px 16px 14px;
+  }
+
+  .mobile-menu.open {
+    display: block;
+  }
+
+  .mobile-lang-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mobile-lang-btn {
+    height: 36px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mobile-lang-btn.active {
+    background: var(--teak);
+    border-color: var(--teak);
+    color: #fff;
+  }
+
+  .mobile-menu-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .mobile-menu-links a {
+    padding: 11px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text);
+    text-align: center;
+  }
+
+  .mobile-menu-links a.active {
+    background: var(--teak-soft);
+    border-color: var(--teak);
+    color: var(--teak-dark);
+  }
+
+  /* ================= MOBILE BOTTOM TAB BAR ================= */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom, 0px));
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    background: rgba(255, 255, 255, 0.98);
+    border-top: 1px solid var(--border);
+    z-index: 85;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+  }
+
+  .bottom-nav a,
+  .bottom-nav button {
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    height: 100%;
+    font-size: 10.5px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    padding: 0 2px;
+  }
+
+  .bottom-nav a.active,
+  .bottom-nav button.active {
+    color: var(--teak);
+  }
+
+  .bottom-badge {
+    position: absolute;
+    top: 6px;
+    right: calc(50% - 18px);
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: var(--heart);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bottom-badge.show {
+    display: inline-flex;
+  }
+
+  /* ================= HERO (COMPACT & HUMAN) ================= */
+  .hero {
+    padding: 20px 0 24px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+
+  .hero-location {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--teak);
+    margin: 0 0 8px;
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 10px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .hero-lead {
+    margin: 0 0 16px;
+    color: var(--text-muted);
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  .hero-lead strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .hero-cta-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 0.15s, border-color 0.15s;
+    text-align: center;
+  }
+
+  .btn-primary {
+    background: var(--teak);
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background: var(--teak-dark);
+  }
+
+  .btn-outline {
+    background: var(--surface);
+    color: var(--teak-dark);
+    border-color: var(--border-strong);
+  }
+
+  .btn-outline:hover {
+    background: var(--bg);
+  }
+
+  .btn-green {
+    background: var(--green);
+    color: #fff;
+  }
+
+  .btn-green:hover {
+    background: var(--green-dark);
+  }
+
+  .trust-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  .trust-item {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 9px 10px;
+  }
+
+  .trust-item strong {
+    display: block;
+    font-size: 12.5px;
+    color: var(--teak-dark);
+    line-height: 1.25;
+  }
+
+  .trust-item span {
+    display: block;
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+    line-height: 1.3;
+  }
+
+  .hero-photo-card {
+    background: var(--surface-img);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .hero-photo-wrap {
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    background: var(--surface-img);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    cursor: pointer;
+  }
+
+  .hero-photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+  }
+
+  .hero-photo-caption {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hero-photo-caption strong {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+
+  .hero-photo-caption span {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  .hero-dots {
+    display: flex;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .hero-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    border: none;
+    background: var(--border-strong);
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .hero-dot.active {
+    background: var(--teak);
+    width: 18px;
+    border-radius: 99px;
+  }
+
+  /* ================= SECTION HEADERS ================= */
+  section {
+    padding: 28px 0;
+  }
+
+  .section-head {
+    margin-bottom: 16px;
+  }
+
+  .section-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--teak);
+    margin: 0 0 4px;
+  }
+
+  .section-head h2 {
+    font-family: var(--serif);
+    font-size: 22px;
+    line-height: 1.28;
+    margin: 0 0 6px;
+    color: var(--text);
+  }
+
+  .section-head p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+
+  /* ================= MANDHIRS CATALOGUE ================= */
+  .controls-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .search-and-mode {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .search-input {
+    flex: 1;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 14px;
+    min-width: 0;
+  }
+
+  .search-input:focus {
+    outline: 2px solid var(--teak);
+    outline-offset: -1px;
+  }
+
+  .mode-switch {
+    display: inline-flex;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 3px;
+    flex-shrink: 0;
+  }
+
+  .mode-btn {
+    height: 34px;
+    padding: 0 11px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mode-btn.active {
+    background: var(--surface);
+    color: var(--teak-dark);
+    box-shadow: var(--shadow);
+  }
+
+  .chip-scroll {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .chip-scroll::-webkit-scrollbar { display: none; }
+
+  .cat-chip {
+    flex-shrink: 0;
+    height: 36px;
+    padding: 0 13px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .cat-chip .n {
+    font-size: 11.5px;
+    color: var(--text-muted);
+  }
+
+  .cat-chip.active {
+    background: var(--teak);
+    border-color: var(--teak);
+    color: #fff;
+  }
+
+  .cat-chip.active .n {
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .finish-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .finish-chips {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    max-width: 100%;
+  }
+
+  .finish-chips::-webkit-scrollbar { display: none; }
+
+  .finish-chip {
+    flex-shrink: 0;
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .finish-chip.active {
+    background: var(--surface);
+    border-color: var(--teak);
+    color: var(--teak-dark);
+  }
+
+  .results-meta {
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  /* ================= SWIPE CARD VIEW ================= */
+  .swipe-shell {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .swipe-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    touch-action: pan-y;
+    user-select: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .swipe-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 4.3;
+    max-height: 480px;
+    background: var(--surface-img);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    cursor: pointer;
+  }
+
+  .swipe-stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .stage-counter {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(44, 30, 20, 0.78);
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 999px;
+  }
+
+  .stage-type-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--teak-dark);
+    border: 1px solid var(--border-strong);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+  }
+
+  .angle-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong);
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+  }
+
+  .angle-nav-btn.prev { left: 10px; }
+  .angle-nav-btn.next { right: 10px; }
+
+  .thumb-strip {
+    display: flex;
+    gap: 7px;
+    padding: 10px 12px 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .thumb-strip::-webkit-scrollbar { display: none; }
+
+  .thumb-btn {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    padding: 2px;
+    border-radius: 7px;
+    border: 2px solid transparent;
+    background: var(--surface-img);
+    cursor: pointer;
+    overflow: hidden;
+  }
+
+  .thumb-btn.active { border-color: var(--teak); }
+
+  .thumb-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  .swipe-body { padding: 12px 14px 14px; }
+
+  .swipe-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .swipe-body h3 {
+    font-family: var(--serif);
+    font-size: 18px;
+    margin: 0;
+    line-height: 1.25;
+  }
+
+  .item-code {
+    font-size: 12px;
+    color: var(--text-light);
+    font-weight: 600;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .swipe-desc {
+    margin: 6px 0 10px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  .spec-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .spec-tag {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+  }
+
+  .spec-tag.teak {
+    background: var(--teak-soft);
+    border-color: #E2CBB6;
+    color: var(--teak-dark);
+  }
+
+  .card-action-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .btn-save {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+  }
+
+  .btn-save.saved {
+    background: #FDF1F1;
+    border-color: #E5B4B4;
+    color: var(--heart);
+  }
+
+  .deck-pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .pager-btn {
+    flex: 1;
+    height: 44px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .pager-btn:hover { background: var(--surface-soft); }
+
+  .pager-status {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .swipe-hint {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-light);
+    margin: 8px 0 0;
+  }
+
+  /* ================= GRID VIEW ================= */
+  .catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .grid-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+  }
+
+  .grid-img-box {
+    position: relative;
+    aspect-ratio: 4 / 4.4;
+    background: var(--surface-img);
+    padding: 6px;
+    cursor: pointer;
+  }
+
+  .grid-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .grid-angle-pill {
+    position: absolute;
+    bottom: 6px;
+    left: 6px;
+    background: rgba(44, 30, 20, 0.74);
+    color: #fff;
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+  }
+
+  .grid-heart {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .grid-heart.saved {
+    color: var(--heart);
+    border-color: #E5B4B4;
+  }
+
+  .grid-info {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .grid-info h3 {
+    font-family: var(--serif);
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.25;
+    color: var(--text);
+  }
+
+  .grid-meta {
+    font-size: 11.5px;
+    color: var(--text-muted);
+  }
+
+  .grid-open-btn {
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--teak);
+    background: none;
+    border: none;
+    text-align: left;
+    padding-left: 0;
+    cursor: pointer;
+  }
+
+  /* ================= OUR CRAFT ================= */
+  .section-alt {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .craft-steps {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .step-card {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 14px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+
+  .step-num {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--teak);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .step-card h3 {
+    font-size: 15px;
+    margin: 0 0 4px;
+    color: var(--text);
+  }
+
+  .step-card p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  .teak-note {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: var(--radius);
+    background: var(--teak-soft);
+    border: 1px solid #DFC7B0;
+  }
+
+  .teak-note h3 {
+    font-family: var(--serif);
+    font-size: 16px;
+    margin: 0 0 5px;
+    color: var(--teak-dark);
+  }
+
+  .teak-note p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+
+  /* ================= WORKSHOP GALLERY ================= */
+  .workshop-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .workshop-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+
+  .workshop-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    cursor: pointer;
+  }
+
+  .workshop-caption { padding: 12px 14px 14px; }
+
+  .workshop-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--teak);
+    margin-bottom: 4px;
+  }
+
+  .workshop-caption h3 {
+    font-family: var(--serif);
+    font-size: 16.5px;
+    margin: 0 0 5px;
+  }
+
+  .workshop-caption p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  /* ================= ABOUT US ================= */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .about-story {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+
+  .about-story h3 {
+    font-family: var(--serif);
+    font-size: 18px;
+    margin: 0 0 10px;
+  }
+
+  .about-story p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  .about-story p:last-child { margin-bottom: 0; }
+
+  .about-facts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .fact-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+  }
+
+  .fact-box strong {
+    display: block;
+    font-size: 14px;
+    color: var(--teak-dark);
+    margin-bottom: 3px;
+  }
+
+  .fact-box p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  /* ================= CUSTOM ORDER FORM ================= */
+  .order-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .field label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 5px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14.5px;
+  }
+
+  .field textarea {
+    min-height: 84px;
+    resize: vertical;
+  }
+
+  .shortlist-summary {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    border: 1px solid var(--border);
+  }
+
+  .shortlist-summary h4 {
+    margin: 0 0 6px;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+
+  .shortlist-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .saved-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+
+  .saved-pill button {
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0;
+    font-weight: 700;
+  }
+
+  .order-actions {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .copy-feedback {
+    font-size: 13px;
+    color: var(--green);
+    font-weight: 600;
+    min-height: 18px;
+  }
+
+  /* ================= FOOTER ================= */
+  .site-footer {
+    padding: 22px 0 28px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .footer-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-brand strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--teak-dark);
+    margin-bottom: 3px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-weight: 500;
+  }
+
+  /* ================= SHORTLIST DRAWER ================= */
+  .drawer-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(25, 16, 10, 0.45);
+    z-index: 120;
+  }
+
+  .drawer-backdrop.open { display: block; }
+
+  .drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(380px, 92vw);
+    background: var(--surface);
+    z-index: 125;
+    transform: translateX(100%);
+    transition: transform 0.22s ease;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -6px 0 24px rgba(0, 0, 0, 0.16);
+  }
+
+  .drawer.open { transform: translateX(0); }
+
+  .drawer-head {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .drawer-head h3 {
+    font-family: var(--serif);
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .icon-close {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .drawer-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .drawer-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+  }
+
+  .drawer-item img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    background: var(--surface-img);
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+
+  .drawer-item-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .drawer-item-info strong {
+    display: block;
+    font-size: 13.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .drawer-item-info span {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  .drawer-foot {
+    padding: 12px 16px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    gap: 8px;
+  }
+
+  /* ================= LIGHTBOX ================= */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 140;
+    background: rgba(20, 14, 10, 0.92);
+    padding: 16px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .lightbox.open { display: flex; }
+
+  .lightbox-top {
+    width: 100%;
+    max-width: 920px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    gap: 10px;
+  }
+
+  .lightbox-title {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .lightbox-img-wrap {
+    flex: 1;
+    width: 100%;
+    max-width: 920px;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .lightbox-img-wrap img {
+    max-width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+
+  .lightbox-controls {
+    display: flex;
+    gap: 10px;
+  }
+
+  .lb-btn {
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 28px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text-muted);
+  }
+
+  /* ================= TABLET & DESKTOP ENHANCEMENTS ================= */
+  @media (min-width: 640px) {
+    .catalog-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .craft-steps {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .form-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .field.full {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (min-width: 920px) {
+    body { padding-bottom: 0; }
+    .bottom-nav,
+    .menu-toggle,
+    .mobile-menu {
+      display: none !important;
+    }
+    .desktop-nav { display: flex; }
+    .brand-name { font-size: 17px; }
+    .hero { padding: 36px 0 40px; }
+    .hero-grid {
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+    }
+    .hero h1 { font-size: 34px; }
+    .hero-cta-row { max-width: 400px; }
+    section { padding: 44px 0; }
+    .section-head h2 { font-size: 27px; }
+    .workshop-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .about-grid {
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 20px;
+    }
+    .footer-inner {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-name">TenaliPoojaMandhiralu.com</span>
+        <span class="brand-sub" data-i18n="brand_sub">Pedharavuru · 100% Pure Teak Wood</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main menu">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">Home</a>
+        <a href="#mandhirs" class="nav-link" data-i18n="nav_mandhirs">Mandhirs</a>
+        <a href="#craft" class="nav-link" data-i18n="nav_craft">Our Craft</a>
+        <a href="#workshop" class="nav-link" data-i18n="nav_workshop">Workshop</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_order">Custom Order</a>
+      </nav>
+
+      <div class="header-actions">
+        <select id="langSelect" class="lang-select" aria-label="Select Language">
+          <option value="en">EN</option>
+          <option value="te">తెలుగు</option>
+          <option value="ta">தமிழ்</option>
+        </select>
+
+        <button class="shortlist-btn" id="openShortlistBtn" type="button" aria-label="Open shortlist">
+          <span data-i18n="saved_label">Saved</span>
+          <span class="count" id="headerSavedCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggleBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DROPDOWN MENU (LANGUAGE PILLS + SAME 6 MENU ITEMS) -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile menu">
+    <div class="mobile-lang-row">
+      <button type="button" class="mobile-lang-btn" data-lang="en">English</button>
+      <button type="button" class="mobile-lang-btn" data-lang="te">తెలుగు</button>
+      <button type="button" class="mobile-lang-btn" data-lang="ta">தமிழ்</button>
+    </div>
+    <div class="mobile-menu-links">
+      <a href="#home" class="m-nav-link" data-i18n="nav_home">Home</a>
+      <a href="#mandhirs" class="m-nav-link" data-i18n="nav_mandhirs">Mandhirs</a>
+      <a href="#craft" class="m-nav-link" data-i18n="nav_craft">Our Craft</a>
+      <a href="#workshop" class="m-nav-link" data-i18n="nav_workshop">Workshop</a>
+      <a href="#about" class="m-nav-link" data-i18n="nav_about">About Us</a>
+      <a href="#contact" class="m-nav-link" data-i18n="nav_order">Custom Order</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-location" data-i18n="hero_loc">Pedharavuru Village · Near Tenali, Andhra Pradesh</p>
+        <h1 data-i18n="hero_title">100% Pure Teak Wood Pooja Mandhiralu</h1>
+        <p class="hero-lead" data-i18n-html="hero_lead">
+          Handmade by experienced carpenters in our village shed at <strong>Pedharavuru</strong> near Tenali. Every mandhiram is built from solid, seasoned <strong>teak timber procured directly from Tenali local merchants</strong> — no plywood, no MDF, made to last for generations.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#mandhirs" class="btn btn-primary" data-i18n="hero_cta_browse">Browse 17 Mandhirs</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="nav_order">Custom Order</a>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-item">
+            <strong data-i18n="trust_1_t">100% Teak Wood</strong>
+            <span data-i18n="trust_1_s">Zero plywood or MDF</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_2_t">Pedharavuru Made</strong>
+            <span data-i18n="trust_2_s">Local village carpenters</span>
+          </div>
+          <div class="trust-item">
+            <strong data-i18n="trust_3_t">Tenali Timber</strong>
+            <span data-i18n="trust_3_s">From local merchants</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-card">
+        <div class="hero-photo-wrap" id="heroPhotoWrap" title="Tap to view larger">
+          <img id="heroImg" src="" alt="Handcrafted solid teak wood Pooja Mandir" />
+        </div>
+        <div class="hero-photo-caption">
+          <div>
+            <strong id="heroTitle">Solid Teak Pooja Mandir</strong>
+            <span id="heroMeta">100% Pure Teak Wood · Pedharavuru</span>
+          </div>
+          <div class="hero-dots" id="heroDots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANDHIRS COLLECTION -->
+  <section id="mandhirs">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="cat_kicker">Handcrafted Catalogue</p>
+        <h2 data-i18n="cat_title">Browse Our Teak Pooja Mandhiralu</h2>
+        <p data-i18n="cat_sub">Swipe through all 17 designs (66 views). Tap any photo to zoom, or switch between room view and real workshop photos.</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="search-and-mode">
+          <input type="search" id="searchInput" class="search-input" placeholder="Search gopuram, bell doors, teak, LED..." aria-label="Search mandirs" />
+          <div class="mode-switch" role="tablist" aria-label="View mode">
+            <button type="button" class="mode-btn active" id="modeSwipeBtn" data-mode="swipe" data-i18n="mode_swipe">Swipe</button>
+            <button type="button" class="mode-btn" id="modeGridBtn" data-mode="grid" data-i18n="mode_grid">Grid</button>
+          </div>
+        </div>
+
+        <div class="chip-scroll" id="categoryChips" aria-label="Categories"></div>
+
+        <div class="finish-row">
+          <div class="finish-chips" id="finishChips" aria-label="Wood finishes"></div>
+          <span class="results-meta" id="resultsMeta"></span>
+        </div>
+      </div>
+
+      <div id="swipeView" class="swipe-shell"></div>
+      <div id="gridView" class="catalog-grid" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- OUR CRAFT SECTION -->
+  <section id="craft" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="craft_kicker">How Every Mandhiram Is Made</p>
+        <h2 data-i18n="craft_title">From Tenali Timber Yards to Your Pooja Room</h2>
+        <p data-i18n="craft_sub">Simple, honest carpentry done locally in our village — every joint, dome, and drawer is solid teak.</p>
+      </div>
+
+      <div class="craft-steps">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <div>
+            <h3 data-i18n="step_1_t">Teak Procured from Tenali Local Merchants</h3>
+            <p data-i18n="step_1_p">We hand-pick seasoned, straight-grain solid teak logs and thick planks directly from trusted timber merchants in Tenali.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <div>
+            <h3 data-i18n="step_2_t">Proper Seasoning &amp; Solid Joinery</h3>
+            <p data-i18n="step_2_p">Each plank is planed and fitted with traditional mortise-and-tenon joinery so drawers slide cleanly and doors stay aligned year after year.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <div>
+            <h3 data-i18n="step_3_t">Hand-Carved in Pedharavuru Village</h3>
+            <p data-i18n="step_3_p">Our carpenters in Pedharavuru carve every stepped gopuram, lotus border, Om &amp; Swastik panel, and kalash finial by hand with chisels.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">4</span>
+          <div>
+            <h3 data-i18n="step_4_t">Brass Bells &amp; Warm Hand Polish</h3>
+            <p data-i18n="step_4_p">Finished in Golden Teak, Deep Mahogany, Dark Walnut, or White LED-backlit polish, fitted with real brass bells and sturdy hardware.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="teak-note">
+        <h3 data-i18n="why_teak_t">Why 100% Solid Teak Wood Matters</h3>
+        <p data-i18n="why_teak_p">Many store-bought mandirs use thin veneer over plywood or MDF that swells from kumkum, camphor, oil lamps, and damp cloth wiping. Pure solid teak naturally resists termites and moisture, holds sharp carvings cleanly, and looks richer as it ages.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKSHOP SECTION -->
+  <section id="workshop">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="ws_kicker">Inside Our Shed</p>
+        <h2 data-i18n="ws_title">Pedharavuru Carpenters at Work</h2>
+        <p data-i18n="ws_sub">Real work inside our village carpentry shed near Tenali and the local Tenali timber yards where our teak comes from. Tap any photo to enlarge.</p>
+      </div>
+
+      <div class="workshop-grid">
+        <article class="workshop-card">
+          <img class="workshop-img" src="ws_pedharavuru_carving.jpg" alt="Village carpenters hand-carving a teak wood Pooja Mandir in Pedharavuru shed" data-i18n-cap="ws_1_t" />
+          <div class="workshop-caption">
+            <div class="workshop-label" data-i18n="ws_1_l">Pedharavuru Shed · Hand Carving</div>
+            <h3 data-i18n="ws_1_t">Chiseled by Hand in Pedharavuru</h3>
+            <p data-i18n="ws_1_p">Local village carpenters shaping stepped gopuram tiers, pillars, and traditional floral borders directly from solid teak planks.</p>
+          </div>
+        </article>
+
+        <article class="workshop-card">
+          <img class="workshop-img" src="ws_tenali_teak_timber.jpg" alt="Seasoned teak wood logs and planks at a Tenali local timber merchant yard" data-i18n-cap="ws_2_t" />
+          <div class="workshop-caption">
+            <div class="workshop-label" data-i18n="ws_2_l">Tenali Local Merchants · Raw Timber</div>
+            <h3 data-i18n="ws_2_t">100% Teak from Tenali Timber Yards</h3>
+            <p data-i18n="ws_2_p">Every board is measured and inspected at local Tenali timber merchants before coming to our shed, supporting local livelihoods.</p>
+          </div>
+        </article>
+
+        <article class="workshop-card">
+          <img class="workshop-img" src="ws_pedharavuru_bells_polish.jpg" alt="Village artisan polishing and fitting brass bells on a teak Pooja Mandir in Pedharavuru" data-i18n-cap="ws_3_t" />
+          <div class="workshop-caption">
+            <div class="workshop-label" data-i18n="ws_3_l">Finishing · Brass Bells &amp; Polish</div>
+            <h3 data-i18n="ws_3_t">Hand Polish &amp; Traditional Brass Bells</h3>
+            <p data-i18n="ws_3_p">Before delivery, every mandhiram is hand-sanded, polished to bring out the natural teak grain, and fitted with brass bells and kalash finials.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="about_kicker">About Us</p>
+        <h2>TenaliPoojaMandhiralu.com</h2>
+        <p data-i18n="about_sub">Honest village woodcraft from Pedharavuru, Tenali Mandal, Guntur District, Andhra Pradesh.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-story">
+          <h3 data-i18n="about_story_t">Made by Pedharavuru Carpenters, Not a Factory</h3>
+          <p data-i18n-html="about_p1">Just outside Tenali, <strong>Pedharavuru</strong> is home to skilled carpenters who have crafted solid wooden doors and home temples for generations. Instead of mass-producing hollow furniture in distant factories, we build each pooja mandhiram carefully in our village shed.</p>
+          <p data-i18n-html="about_p2">We buy our teak timber directly from <strong>Tenali local merchants</strong> so we know the exact wood going into every pillar, drawer, and gopuram. Because you work directly with our village workshop, you get pure 100% teak quality and custom dimensions tailored to your exact pooja space.</p>
+        </div>
+
+        <div class="about-facts">
+          <div class="fact-box">
+            <strong data-i18n="fact_1_t">Workshop Location</strong>
+            <p data-i18n="fact_1_p">Pedharavuru Village, near Tenali, Guntur District, Andhra Pradesh.</p>
+          </div>
+          <div class="fact-box">
+            <strong data-i18n="fact_2_t">Wood Guarantee</strong>
+            <p data-i18n="fact_2_p">100% pure solid teak wood procured from Tenali local timber merchants — no plywood, no particle board.</p>
+          </div>
+          <div class="fact-box">
+            <strong data-i18n="fact_3_t">Custom Sizing Available</strong>
+            <p data-i18n="fact_3_p">Choose any of our 17 designs or adjust width, height, depth, drawers, bell doors, and LED lighting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM ORDER / INQUIRY SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="order_kicker">Direct From Pedharavuru</p>
+        <h2 data-i18n="order_title">Custom Order &amp; Price Inquiry</h2>
+        <p data-i18n="order_sub">Pick your preferred size and finish below. Any mandirs you saved will be attached automatically so you can send one clear WhatsApp message.</p>
+      </div>
+
+      <div class="order-card">
+        <form id="inquiryForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="orderSize" data-i18n="lbl_size">Preferred Size</label>
+              <select id="orderSize">
+                <option value="Grand / Tall Floor Temple" data-i18n="opt_grand">Grand / Tall Floor Temple</option>
+                <option value="Medium Floor-Standing" data-i18n="opt_medium">Medium Floor-Standing</option>
+                <option value="Compact / Minimal" data-i18n="opt_compact">Compact / Minimal</option>
+                <option value="Custom Dimensions" data-i18n="opt_custom">Custom Dimensions</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="orderFinish" data-i18n="lbl_finish">Preferred Teak Finish</label>
+              <select id="orderFinish">
+                <option value="Golden Teak (Natural Polish)" data-i18n="fin_golden">Golden Teak (Natural Polish)</option>
+                <option value="Deep Mahogany" data-i18n="fin_mahogany">Deep Mahogany</option>
+                <option value="Dark Rosewood / Walnut" data-i18n="fin_walnut">Dark Rosewood / Walnut</option>
+                <option value="Ivory & White LED" data-i18n="fin_white">Ivory &amp; White LED</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="orderDims" data-i18n="lbl_dims">Your Pooja Space Size (Optional)</label>
+              <input type="text" id="orderDims" placeholder="e.g., 3ft W x 5ft H x 2ft D" />
+            </div>
+            <div class="field">
+              <label for="orderCity" data-i18n="lbl_city">Delivery City / Town</label>
+              <input type="text" id="orderCity" placeholder="e.g., Tenali, Vijayawada, Hyderabad" />
+            </div>
+            <div class="field full">
+              <label for="orderNotes" data-i18n="lbl_notes">Special Requests (Bells, Drawers, Carving, LED)</label>
+              <textarea id="orderNotes" placeholder="e.g., Pull-out aarti tray, Om & Swastik bell doors, warm LED spotlight..."></textarea>
+            </div>
+          </div>
+
+          <div class="shortlist-summary">
+            <h4 id="formSavedHeading">Shortlisted Mandhirs (0)</h4>
+            <div class="shortlist-chips" id="formSavedChips"></div>
+          </div>
+
+          <div class="order-actions">
+            <button type="submit" class="btn btn-green" data-i18n="btn_copy_wa">Copy WhatsApp Inquiry Message</button>
+            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>TenaliPoojaMandhiralu.com</strong>
+        <span data-i18n="footer_sub">100% Pure Teak Wood · Handmade in Pedharavuru near Tenali · Timber from Tenali Local Merchants</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#mandhirs" data-i18n="nav_mandhirs">Mandhirs</a>
+        <a href="#craft" data-i18n="nav_craft">Our Craft</a>
+        <a href="#workshop" data-i18n="nav_workshop">Workshop</a>
+        <a href="#about" data-i18n="nav_about">About Us</a>
+        <a href="#contact" data-i18n="nav_order">Custom Order</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM TAB BAR -->
+  <nav class="bottom-nav" aria-label="Quick mobile navigation">
+    <a href="#home" class="b-nav-link active">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 9.5V20h14V9.5"></path></svg>
+      <span data-i18n="bnav_home">Home</span>
+    </a>
+    <a href="#mandhirs" class="b-nav-link">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="7" height="7" rx="1"></rect><rect x="13" y="4" width="7" height="7" rx="1"></rect><rect x="4" y="13" width="7" height="7" rx="1"></rect><rect x="13" y="13" width="7" height="7" rx="1"></rect></svg>
+      <span data-i18n="bnav_mandhirs">Mandhirs</span>
+    </a>
+    <a href="#workshop" class="b-nav-link">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 20h18"></path><path d="M5 20V9l7-4 7 4v11"></path><path d="M10 20v-6h4v6"></path></svg>
+      <span data-i18n="bnav_workshop">Workshop</span>
+    </a>
+    <button type="button" id="bottomSavedBtn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20.5s-7.5-4.8-9.2-9.2C1.6 8 3.6 5 6.8 5c1.9 0 3.5 1 4.2 2.4h2C13.7 6 15.3 5 17.2 5c3.2 0 5.2 3 4 6.3-1.7 4.4-9.2 9.2-9.2 9.2z"></path></svg>
+      <span data-i18n="saved_label">Saved</span>
+      <span class="bottom-badge" id="bottomSavedCount">0</span>
+    </button>
+    <a href="#contact" class="b-nav-link">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.5A8.4 8.4 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5z"></path></svg>
+      <span data-i18n="bnav_order">Order</span>
+    </a>
+  </nav>
+
+  <!-- SHORTLIST SLIDE-OVER DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="shortlistDrawer" aria-label="Shortlisted mandirs">
+    <div class="drawer-head">
+      <h3 data-i18n="drawer_title">Your Shortlist</h3>
+      <button type="button" class="icon-close" id="closeDrawerBtn" aria-label="Close shortlist">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot">
+      <a href="#contact" class="btn btn-primary" id="drawerGoOrderBtn" data-i18n="drawer_use">Use in Custom Order</a>
+      <button type="button" class="btn btn-outline" id="drawerClearBtn" data-i18n="drawer_clear">Clear Shortlist</button>
+    </div>
+  </aside>
+
+  <!-- FULLSCREEN IMAGE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lightbox-top">
+      <span class="lightbox-title" id="lightboxTitle"></span>
+      <button type="button" class="icon-close" id="closeLightboxBtn" aria-label="Close image viewer">&times;</button>
+    </div>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+    <div class="lightbox-controls" id="lightboxControls">
+      <button type="button" class="lb-btn" id="lbPrevBtn">&larr; Previous</button>
+      <button type="button" class="lb-btn" id="lbNextBtn">Next &rarr;</button>
+    </div>
+  </div>
+
+<script src="data.js?v=recreated4"></script>
+<script>
+(function () {
+  const I18N = {
+    en: {
+      brand_sub: 'Pedharavuru · 100% Pure Teak Wood',
+      nav_home: 'Home',
+      nav_mandhirs: 'Mandhirs',
+      nav_craft: 'Our Craft',
+      nav_workshop: 'Workshop',
+      nav_about: 'About Us',
+      nav_order: 'Custom Order',
+      bnav_home: 'Home',
+      bnav_mandhirs: 'Mandhirs',
+      bnav_workshop: 'Workshop',
+      bnav_order: 'Order',
+      saved_label: 'Saved',
+      hero_loc: 'Pedharavuru Village · Near Tenali, Andhra Pradesh',
+      hero_title: '100% Pure Teak Wood Pooja Mandhiralu',
+      hero_lead: 'Handmade by experienced carpenters in our village shed at <strong>Pedharavuru</strong> near Tenali. Every mandhiram is built from solid, seasoned <strong>teak timber procured directly from Tenali local merchants</strong> — no plywood, no MDF, made to last for generations.',
+      hero_cta_browse: 'Browse 17 Mandhirs',
+      trust_1_t: '100% Teak Wood',
+      trust_1_s: 'Zero plywood or MDF',
+      trust_2_t: 'Pedharavuru Made',
+      trust_2_s: 'Local village carpenters',
+      trust_3_t: 'Tenali Timber',
+      trust_3_s: 'From local merchants',
+      cat_kicker: 'Handcrafted Catalogue',
+      cat_title: 'Browse Our Teak Pooja Mandhiralu',
+      cat_sub: 'Swipe through all 17 designs (66 views). Tap any photo to zoom, or switch between room view and real workshop photos.',
+      search_ph: 'Search gopuram, bell doors, teak, LED...',
+      mode_swipe: 'Swipe',
+      mode_grid: 'Grid',
+      cat_all: 'All Mandhirs',
+      cat_grand: 'Grand / Tall',
+      cat_medium: 'Medium',
+      cat_compact: 'Compact',
+      cat_gopuram: 'Gopuram',
+      cat_arch: 'Open Arch',
+      cat_bells: 'Bell Doors',
+      cat_jaali: 'Glass & Jaali',
+      cat_white: 'White LED',
+      all_finishes: 'All Finishes',
+      designs_word: 'designs',
+      photos_word: 'photos',
+      badge_teak: '100% Solid Teak',
+      switch_real: 'Switch to Real Photo',
+      switch_room: 'Switch to Room View',
+      save_btn: 'Save Design',
+      saved_btn: 'Saved in Shortlist',
+      ask_price: 'Ask Price',
+      prev_btn: 'Previous',
+      next_btn: 'Next',
+      of_word: 'of',
+      swipe_hint: 'Tip: Swipe left or right on the card to browse designs, or tap the photo to zoom.',
+      view_angles: 'View all angles',
+      empty_search: 'No mandhirs match your search. Clear the search box to see all 17 teak designs.',
+      craft_kicker: 'How Every Mandhiram Is Made',
+      craft_title: 'From Tenali Timber Yards to Your Pooja Room',
+      craft_sub: 'Simple, honest carpentry done locally in our village — every joint, dome, and drawer is solid teak.',
+      step_1_t: 'Teak Procured from Tenali Local Merchants',
+      step_1_p: 'We hand-pick seasoned, straight-grain solid teak logs and thick planks directly from trusted timber merchants in Tenali.',
+      step_2_t: 'Proper Seasoning & Solid Joinery',
+      step_2_p: 'Each plank is planed and fitted with traditional mortise-and-tenon joinery so drawers slide cleanly and doors stay aligned year after year.',
+      step_3_t: 'Hand-Carved in Pedharavuru Village',
+      step_3_p: 'Our carpenters in Pedharavuru carve every stepped gopuram, lotus border, Om & Swastik panel, and kalash finial by hand with chisels.',
+      step_4_t: 'Brass Bells & Warm Hand Polish',
+      step_4_p: 'Finished in Golden Teak, Deep Mahogany, Dark Walnut, or White LED-backlit polish, fitted with real brass bells and sturdy hardware.',
+      why_teak_t: 'Why 100% Solid Teak Wood Matters',
+      why_teak_p: 'Many store-bought mandirs use thin veneer over plywood or MDF that swells from kumkum, camphor, oil lamps, and damp cloth wiping. Pure solid teak naturally resists termites and moisture, holds sharp carvings cleanly, and looks richer as it ages.',
+      ws_kicker: 'Inside Our Shed',
+      ws_title: 'Pedharavuru Carpenters at Work',
+      ws_sub: 'Real work inside our village carpentry shed near Tenali and the local Tenali timber yards where our teak comes from. Tap any photo to enlarge.',
+      ws_1_l: 'Pedharavuru Shed · Hand Carving',
+      ws_1_t: 'Chiseled by Hand in Pedharavuru',
+      ws_1_p: 'Local village carpenters shaping stepped gopuram tiers, pillars, and traditional floral borders directly from solid teak planks.',
+      ws_2_l: 'Tenali Local Merchants · Raw Timber',
+      ws_2_t: '100% Teak from Tenali Timber Yards',
+      ws_2_p: 'Every board is measured and inspected at local Tenali timber merchants before coming to our shed, supporting local livelihoods.',
+      ws_3_l: 'Finishing · Brass Bells & Polish',
+      ws_3_t: 'Hand Polish & Traditional Brass Bells',
+      ws_3_p: 'Before delivery, every mandhiram is hand-sanded, polished to bring out the natural teak grain, and fitted with brass bells and kalash finials.',
+      about_kicker: 'About Us',
+      about_sub: 'Honest village woodcraft from Pedharavuru, Tenali Mandal, Guntur District, Andhra Pradesh.',
+      about_story_t: 'Made by Pedharavuru Carpenters, Not a Factory',
+      about_p1: 'Just outside Tenali, <strong>Pedharavuru</strong> is home to skilled carpenters who have crafted solid wooden doors and home temples for generations. Instead of mass-producing hollow furniture in distant factories, we build each pooja mandhiram carefully in our village shed.',
+      about_p2: 'We buy our teak timber directly from <strong>Tenali local merchants</strong> so we know the exact wood going into every pillar, drawer, and gopuram. Because you work directly with our village workshop, you get pure 100% teak quality and custom dimensions tailored to your exact pooja space.',
+      fact_1_t: 'Workshop Location',
+      fact_1_p: 'Pedharavuru Village, near Tenali, Guntur District, Andhra Pradesh.',
+      fact_2_t: 'Wood Guarantee',
+      fact_2_p: '100% pure solid teak wood procured from Tenali local timber merchants — no plywood, no particle board.',
+      fact_3_t: 'Custom Sizing Available',
+      fact_3_p: 'Choose any of our 17 designs or adjust width, height, depth, drawers, bell doors, and LED lighting.',
+      order_kicker: 'Direct From Pedharavuru',
+      order_title: 'Custom Order & Price Inquiry',
+      order_sub: 'Pick your preferred size and finish below. Any mandirs you saved will be attached automatically so you can send one clear WhatsApp message.',
+      lbl_size: 'Preferred Size',
+      lbl_finish: 'Preferred Teak Finish',
+      lbl_dims: 'Your Pooja Space Size (Optional)',
+      lbl_city: 'Delivery City / Town',
+      lbl_notes: 'Special Requests (Bells, Drawers, Carving, LED)',
+      opt_grand: 'Grand / Tall Floor Temple',
+      opt_medium: 'Medium Floor-Standing',
+      opt_compact: 'Compact / Minimal',
+      opt_custom: 'Custom Dimensions',
+      fin_golden: 'Golden Teak (Natural Polish)',
+      fin_mahogany: 'Deep Mahogany',
+      fin_walnut: 'Dark Rosewood / Walnut',
+      fin_white: 'Ivory & White LED',
+      ph_dims: 'e.g., 3ft W x 5ft H x 2ft D',
+      ph_city: 'e.g., Tenali, Vijayawada, Hyderabad',
+      ph_notes: 'e.g., Pull-out aarti tray, Om & Swastik bell doors, warm LED spotlight...',
+      shortlist_head: 'Shortlisted Mandhirs',
+      shortlist_empty_form: 'No mandhirs saved yet — tap Save Design on any mandir above to attach it here.',
+      btn_copy_wa: 'Copy WhatsApp Inquiry Message',
+      copied_msg: 'WhatsApp inquiry copied. Paste it directly in WhatsApp.',
+      footer_sub: '100% Pure Teak Wood · Handmade in Pedharavuru near Tenali · Timber from Tenali Local Merchants',
+      drawer_title: 'Your Shortlist',
+      drawer_empty: 'You have not saved any mandhirs yet. Browse designs and tap Save Design to shortlist your favorites.',
+      drawer_use: 'Use in Custom Order',
+      drawer_clear: 'Clear Shortlist',
+      hero_meta_suffix: '100% Pure Teak Wood'
+    },
+    te: {
+      brand_sub: 'పెదరావూరు · 100% స్వచ్ఛమైన టేకు కలప',
+      nav_home: 'హోమ్',
+      nav_mandhirs: 'మందిరాలు',
+      nav_craft: 'మా పనితనం',
+      nav_workshop: 'వర్క్‌షాప్',
+      nav_about: 'మా గురించి',
+      nav_order: 'కస్టమ్ ఆర్డర్',
+      bnav_home: 'హోమ్',
+      bnav_mandhirs: 'మందిరాలు',
+      bnav_workshop: 'వర్క్‌షాప్',
+      bnav_order: 'ఆర్డర్',
+      saved_label: 'సేవ్',
+      hero_loc: 'పెదరావూరు గ్రామం · తెనాలి దగ్గర, ఆంధ్రప్రదేశ్',
+      hero_title: '100% స్వచ్ఛమైన టేకు కలప పూజా మందిరాలు',
+      hero_lead: 'తెనాలి సమీపంలోని <strong>పెదరావూరు</strong> గ్రామంలోని మా వడ్రంగి షెడ్‌లో అనుభవజ్ఞులైన కార్పెంటర్లు చేత్తో తయారు చేస్తారు. ప్రతి పూజా మందిరానికి <strong>తెనాలి స్థానిక వ్యాపారుల వద్ద నుండి తీసుకున్న నాణ్యమైన టేకు కలప</strong> మాత్రమే వాడతాము — ప్లైవుడ్ లేదా MDF అస్సలు ఉండదు.',
+      hero_cta_browse: '17 మందిరాలు చూడండి',
+      trust_1_t: '100% టేకు కలప',
+      trust_1_s: 'ప్లైవుడ్, MDF అస్సలు ఉండదు',
+      trust_2_t: 'పెదరావూరు కార్పెంటర్లు',
+      trust_2_s: 'గ్రామంలో చేత్తో చెక్కినవి',
+      trust_3_t: 'తెనాలి టింబర్',
+      trust_3_s: 'స్థానిక వ్యాపారుల టేకు',
+      cat_kicker: 'చేతితో తయారైన కలెక్షన్',
+      cat_title: 'మా టేకు పూజా మందిరాలను చూడండి',
+      cat_sub: 'మొత్తం 17 డిజైన్లు (66 ఫోటోలు) స్వైప్ చేసి చూడండి. ఫోటోపై ట్యాప్ చేసి జూమ్ చేయండి లేదా అసలు వర్క్‌షాప్ ఫోటో చూడండి.',
+      search_ph: 'గోపురం, గంటల తలుపులు, టేకు, LED వెతకండి...',
+      mode_swipe: 'స్వైప్',
+      mode_grid: 'గ్రిడ్',
+      cat_all: 'అన్ని మందిరాలు',
+      cat_grand: 'పెద్ద / ఎత్తైనవి',
+      cat_medium: 'మీడియం సైజు',
+      cat_compact: 'చిన్న సైజు',
+      cat_gopuram: 'గోపురం',
+      cat_arch: 'ఓపెన్ ఆర్చ్',
+      cat_bells: 'గంటల తలుపులు',
+      cat_jaali: 'గ్లాస్ & జాలీ',
+      cat_white: 'వైట్ LED',
+      all_finishes: 'అన్ని ఫినిష్‌లు',
+      designs_word: 'డిజైన్లు',
+      photos_word: 'ఫోటోలు',
+      badge_teak: '100% స్వచ్ఛమైన టేకు',
+      switch_real: 'అసలు ఫోటో చూడండి',
+      switch_room: 'రూమ్ వ్యూ చూడండి',
+      save_btn: 'సేవ్ చేయండి',
+      saved_btn: 'సేవ్ చేయబడింది',
+      ask_price: 'ధర అడగండి',
+      prev_btn: 'వెనుకది',
+      next_btn: 'తర్వాతిది',
+      of_word: '/',
+      swipe_hint: 'సూచన: కార్డును ఎడమ లేదా కుడికి స్వైప్ చేసి డిజైన్లు చూడండి. జూమ్ చేయడానికి ఫోటోపై ట్యాప్ చేయండి.',
+      view_angles: 'అన్ని కోణాలు చూడండి',
+      empty_search: 'మీ సెర్చ్‌కు సరిపోయే మందిరాలు లేవు. అన్ని 17 డిజైన్లు చూడటానికి సెర్చ్ క్లియర్ చేయండి.',
+      craft_kicker: 'ప్రతి మందిరం ఎలా తయారవుతుంది',
+      craft_title: 'తెనాలి టింబర్ నుండి మీ పూజా గది వరకు',
+      craft_sub: 'మా గ్రామంలో నిజాయితీగా చేసే సంప్రదాయ వడ్రంగి పని — ప్రతి జాయింట్, గోపురం, డ్రాయర్ స్వచ్ఛమైన టేకుతోనే.',
+      step_1_t: 'తెనాలి స్థానిక వ్యాపారుల వద్ద టేకు ఎంపిక',
+      step_1_p: 'తెనాలిలోని నమ్మకమైన స్థానిక టింబర్ వ్యాపారుల వద్ద నుండి బాగా ఆరిన, గట్టి టేకు దుంగలు మరియు పలకలను స్వయంగా ఎంపిక చేస్తాము.',
+      step_2_t: 'సరైన సీజనింగ్ & గట్టి జాయింటరీ',
+      step_2_p: 'ప్రతి పలకను సమానంగా చెక్కి సంప్రదాయ జాయింటరీతో అమరుస్తాము, తద్వారా తలుపులు మరియు డ్రాయర్లు ఎన్నో ఏళ్లపాటు గట్టిగా ఉంటాయి.',
+      step_3_t: 'పెదరావూరులో చేతితో చెక్కడపు పని',
+      step_3_p: 'పెదరావూరులోని మా కార్పెంటర్లు ప్రతి గోపురం, పద్మ డిజైన్, ఓం & స్వస్తిక్ తలుపులు, కలశాలను ఉలులతో చేత్తో చెక్కుతారు.',
+      step_4_t: 'ఇత్తడి గంటలు & సహజమైన పాలిష్',
+      step_4_p: 'గోల్డెన్ టేకు, మహోగని, డార్క్ వాల్‌నట్ లేదా వైట్ LED ఫినిష్‌లో పాలిష్ చేసి, అసలైన ఇత్తడి గంటలు అమరుస్తాము.',
+      why_teak_t: '100% స్వచ్ఛమైన టేకు కలప ఎందుకు ముఖ్యం?',
+      why_teak_p: 'బయట దొరికే చాలా మందిరాల్లో ప్లైవుడ్ లేదా MDF వాడతారు; అవి కుంకుమ, కర్పూరం, దీపం నూనె, తడి గుడ్డ తుడుపుకు త్వరగా ఉబ్బిపోతాయి. స్వచ్ఛమైన టేకు చెదలు పట్టదు, తేమకు దెబ్బతినదు, ఏళ్లు గడిచేకొద్దీ మరింత అందంగా కనిపిస్తుంది.',
+      ws_kicker: 'మా షెడ్ లోపల',
+      ws_title: 'పెదరావూరు కార్పెంటర్ల పనితనం',
+      ws_sub: 'తెనాలి దగ్గర పెదరావూరులోని మా వడ్రంగి షెడ్ మరియు తెనాలి టింబర్ యార్డ్ దృశ్యాలు. పెద్దగా చూడటానికి ఫోటోపై ట్యాప్ చేయండి.',
+      ws_1_l: 'పెదరావూరు షెడ్ · చేతి చెక్కడం',
+      ws_1_t: 'పెదరావూరులో చేత్తో చెక్కుతున్న దృశ్యం',
+      ws_1_p: 'గ్రామంలోని మా వడ్రంగి నిపుణులు స్వచ్ఛమైన టేకు పలకలపై గోపురం, స్తంభాలు, పూల డిజైన్లను చేత్తో చెక్కుతున్నారు.',
+      ws_2_l: 'తెనాలి స్థానిక వ్యాపారులు · టేకు కలప',
+      ws_2_t: 'తెనాలి టింబర్ యార్డ్ నుండి 100% టేకు',
+      ws_2_p: 'మా షెడ్‌కు తీసుకురాకముందే తెనాలి స్థానిక టింబర్ వ్యాపారుల వద్ద ప్రతి టేకు పలకను కొలిచి పరిశీలిస్తాము.',
+      ws_3_l: 'ఫినిషింగ్ · ఇత్తడి గంటలు & పాలిష్',
+      ws_3_t: 'చేతి పాలిష్ & సంప్రదాయ ఇత్తడి గంటలు',
+      ws_3_p: 'డెలివరీకి ముందు ప్రతి మందిరానికి చేత్తో పాలిష్ వేసి, ఇత్తడి గంటలు మరియు కలశాలను జాగ్రత్తగా అమరుస్తాము.',
+      about_kicker: 'మా గురించి',
+      about_sub: 'పెదరావూరు గ్రామం, తెనాలి మండలం, గుంటూరు జిల్లా, ఆంధ్రప్రదేశ్ నుండి నిజాయితీగల వడ్రంగి పని.',
+      about_story_t: 'ఫ్యాక్టరీ కాదు — పెదరావూరు కార్పెంటర్ల తయారీ',
+      about_p1: 'తెనాలి పక్కనే ఉన్న <strong>పెదరావూరు</strong> గ్రామం తరతరాలుగా గట్టి చెక్క తలుపులు, పూజా మందిరాలు చేసే నైపుణ్యంగల కార్పెంటర్లకు ప్రసిద్ధి. ఫ్యాక్టరీలలో హడావుడిగా కాకుండా మా గ్రామ షెడ్‌లో ప్రతి మందిరాన్ని శ్రద్ధగా తయారు చేస్తాము.',
+      about_p2: 'టేకు కలపను నేరుగా <strong>తెనాలి స్థానిక వ్యాపారుల</strong> వద్ద నుండి కొనుగోలు చేస్తాము. నేరుగా మా వర్క్‌షాప్ ద్వారా ఆర్డర్ చేయడం వల్ల మీకు 100% స్వచ్ఛమైన టేకు నాణ్యతతో పాటు మీ పూజా గదికి సరిపోయే కస్టమ్ కొలతలు లభిస్తాయి.',
+      fact_1_t: 'వర్క్‌షాప్ చిరునామా',
+      fact_1_p: 'పెదరావూరు గ్రామం, తెనాలి దగ్గర, గుంటూరు జిల్లా, ఆంధ్రప్రదేశ్.',
+      fact_2_t: 'కలప హామీ',
+      fact_2_p: 'తెనాలి స్థానిక వ్యాపారుల వద్ద కొనుగోలు చేసిన 100% స్వచ్ఛమైన టేకు — ప్లైవుడ్, పార్టికల్ బోర్డ్ ఉండదు.',
+      fact_3_t: 'కస్టమ్ సైజులు అందుబాటులో',
+      fact_3_p: 'మా 17 డిజైన్లలో ఏదైనా ఎంచుకోవచ్చు లేదా మీ గదికి తగ్గ వెడల్పు, ఎత్తు, డ్రాయర్లు, గంటల తలుపులు చేయించుకోవచ్చు.',
+      order_kicker: 'నేరుగా పెదరావూరు నుండి',
+      order_title: 'కస్టమ్ ఆర్డర్ & ధర విచారణ',
+      order_sub: 'మీకు కావలసిన సైజు, ఫినిష్ ఎంచుకోండి. మీరు సేవ్ చేసిన మందిరాలు ఆటోమేటిక్‌గా జత చేయబడతాయి — ఒకే వాట్సాప్ మెసేజ్ పంపండి.',
+      lbl_size: 'కావలసిన సైజు',
+      lbl_finish: 'టేకు ఫినిష్',
+      lbl_dims: 'మీ పూజా స్థలం కొలతలు (ఐచ్ఛికం)',
+      lbl_city: 'డెలివరీ ఊరు / నగరం',
+      lbl_notes: 'ప్రత్యేక వివరాలు (గంటలు, డ్రాయర్లు, చెక్కడం, LED)',
+      opt_grand: 'పెద్ద / ఎత్తైన మందిరం',
+      opt_medium: 'మీడియం ఫ్లోర్ మందిరం',
+      opt_compact: 'చిన్న / కాంపాక్ట్ మందిరం',
+      opt_custom: 'కస్టమ్ కొలతలు',
+      fin_golden: 'గోల్డెన్ టేకు (సహజ పాలిష్)',
+      fin_mahogany: 'డీప్ మహోగని',
+      fin_walnut: 'డార్క్ రోజ్‌వుడ్ / వాల్‌నట్',
+      fin_white: 'ఐవరీ & వైట్ LED',
+      ph_dims: 'ఉదా: 3 అడుగుల వెడల్పు x 5 అడుగుల ఎత్తు',
+      ph_city: 'ఉదా: తెనాలి, విజయవాడ, హైదరాబాద్',
+      ph_notes: 'ఉదా: హారతి ట్రే, ఓం & స్వస్తిక్ గంటల తలుపులు, LED లైట్...',
+      shortlist_head: 'మీరు సేవ్ చేసిన మందిరాలు',
+      shortlist_empty_form: 'ఇంకా ఏ మందిరాలు సేవ్ చేయలేదు — పైన ఉన్న డిజైన్లపై "సేవ్ చేయండి" నొక్కండి.',
+      btn_copy_wa: 'వాట్సాప్ మెసేజ్ కాపీ చేయండి',
+      copied_msg: 'వాట్సాప్ మెసేజ్ కాపీ అయింది. నేరుగా వాట్సాప్‌లో పేస్ట్ చేసి పంపండి.',
+      footer_sub: '100% స్వచ్ఛమైన టేకు కలప · తెనాలి దగ్గర పెదరావూరులో తయారీ · తెనాలి స్థానిక వ్యాపారుల టేకు',
+      drawer_title: 'మీరు సేవ్ చేసినవి',
+      drawer_empty: 'మీరు ఇంకా ఏ మందిరాలు సేవ్ చేయలేదు. నచ్చిన డిజైన్లపై "సేవ్ చేయండి" నొక్కండి.',
+      drawer_use: 'కస్టమ్ ఆర్డర్‌లో వాడండి',
+      drawer_clear: 'లిస్ట్ క్లియర్ చేయండి',
+      hero_meta_suffix: '100% స్వచ్ఛమైన టేకు'
+    },
+    ta: {
+      brand_sub: 'பெதராவூரு · 100% சுத்தமான தேக்கு மரம்',
+      nav_home: 'முகப்பு',
+      nav_mandhirs: 'மந்திரங்கள்',
+      nav_craft: 'கைவேலை',
+      nav_workshop: 'பட்டறை',
+      nav_about: 'எங்களைப் பற்றி',
+      nav_order: 'ஆர்டர்',
+      bnav_home: 'முகப்பு',
+      bnav_mandhirs: 'மந்திரங்கள்',
+      bnav_workshop: 'பட்டறை',
+      bnav_order: 'ஆர்டர்',
+      saved_label: 'சேமிப்பு',
+      hero_loc: 'பெதராவூரு கிராமம் · தெனாலி அருகே, ஆந்திரப் பிரதேசம்',
+      hero_title: '100% சுத்தமான தேக்கு மர பூஜை மந்திரங்கள்',
+      hero_lead: 'தெனாலி அருகிலுள்ள <strong>பெதராவூரு</strong> கிராமத்தில் உள்ள எங்கள் தச்சுப் பட்டறையில் அனுபவமிக்க தச்சர்களால் கையால் செய்யப்படுகிறது. ஒவ்வொரு பூஜை மந்திரத்திற்கும் <strong>தெனாலி உள்ளூர் வியாபாரிகளிடம் இருந்து பெறப்பட்ட சுத்தமான தேக்கு மரம்</strong> மட்டுமே பயன்படுத்தப்படுகிறது — பிளைவுட், MDF கிடையாது.',
+      hero_cta_browse: '17 மந்திரங்களைப் பார்க்க',
+      trust_1_t: '100% தேக்கு மரம்',
+      trust_1_s: 'பிளைவுட், MDF கிடையாது',
+      trust_2_t: 'பெதராவூரு தச்சர்கள்',
+      trust_2_s: 'கிராமத்தில் கையால் செதுக்கியது',
+      trust_3_t: 'தெனாலி தேக்கு',
+      trust_3_s: 'உள்ளூர் வியாபாரிகளிடம் இருந்து',
+      cat_kicker: 'கையால் செய்யப்பட்ட தொகுப்பு',
+      cat_title: 'எங்கள் தேக்கு பூஜை மந்திரங்களைப் பாருங்கள்',
+      cat_sub: '17 வடிவமைப்புகள் (66 படங்கள்) ஸ்வைப் செய்து பாருங்கள். படத்தைத் தொட்டு பெரிதாக்கலாம் அல்லது நேரடி பட்டறை படத்தைப் பார்க்கலாம்.',
+      search_ph: 'கோபுரம், மணி கதவுகள், தேக்கு, LED தேடுங்கள்...',
+      mode_swipe: 'ஸ்வைப்',
+      mode_grid: 'கிரிட்',
+      cat_all: 'அனைத்து மந்திரங்கள்',
+      cat_grand: 'பெரிய / உயரமானவை',
+      cat_medium: 'நடுத்தர அளவு',
+      cat_compact: 'சிறிய அளவு',
+      cat_gopuram: 'கோபுரம்',
+      cat_arch: 'திறந்த வளைவு',
+      cat_bells: 'மணி கதவுகள்',
+      cat_jaali: 'கண்ணாடி & ஜாலி',
+      cat_white: 'வெள்ளை LED',
+      all_finishes: 'அனைத்து நிறங்கள்',
+      designs_word: 'வடிவங்கள்',
+      photos_word: 'படங்கள்',
+      badge_teak: '100% சுத்தமான தேக்கு',
+      switch_real: 'நேரடி படத்தைப் பார்க்க',
+      switch_room: 'அறை காட்சி பார்க்க',
+      save_btn: 'சேமிக்கவும்',
+      saved_btn: 'சேமிக்கப்பட்டது',
+      ask_price: 'விலை கேட்க',
+      prev_btn: 'முந்தையது',
+      next_btn: 'அடுத்தது',
+      of_word: '/',
+      swipe_hint: 'குறிப்பு: அட்டையை இடது அல்லது வலதுபுறம் ஸ்வைப் செய்து பார்க்கலாம். பெரிதாக்க படத்தைத் தொடவும்.',
+      view_angles: 'அனைத்து கோணங்களும்',
+      empty_search: 'உங்கள் தேடலுக்கு பொருந்தும் மந்திரம் இல்லை. அனைத்து 17 வடிவங்களையும் பார்க்க தேடலை அழிக்கவும்.',
+      craft_kicker: 'ஒவ்வொரு மந்திரமும் உருவாகும் விதம்',
+      craft_title: 'தெனாலி மரக்கடையில் இருந்து உங்கள் பூஜை அறைக்கு',
+      craft_sub: 'எங்கள் கிராமத்தில் நேர்மையாக செய்யப்படும் பாரம்பரிய தச்சு வேலை — ஒவ்வொரு இணைப்பும் கோபுரமும் சுத்தமான தேக்கு.',
+      step_1_t: 'தெனாலி உள்ளூர் வியாபாரிகளிடம் தேக்கு தேர்வு',
+      step_1_p: 'தெனாலியில் உள்ள நம்பகமான உள்ளூர் மர வியாபாரிகளிடம் இருந்து நன்கு உலர்ந்த, உறுதியான தேக்கு மரப் பலகைகளை நேரில் தேர்வு செய்கிறோம்.',
+      step_2_t: 'சரியான பதப்படுத்துதல் & வலுவான இணைப்பு',
+      step_2_p: 'ஒவ்வொரு பலகையையும் சமமாக இழைத்து பாரம்பரிய இணைப்புடன் பொருத்துவதால் கதவுகளும் இழுப்பறைகளும் பல ஆண்டுகள் உறுதியாக இருக்கும்.',
+      step_3_t: 'பெதராவூரு கிராமத்தில் கைச்செதுக்கல்',
+      step_3_p: 'பெதராவூருவில் உள்ள எங்கள் தச்சர்கள் கோபுரம், தாமரை அலங்காரம், ஓம் & ஸ்வஸ்திக் கதவுகள், கலசங்களை உளியால் கையால் செதுக்குகிறார்கள்.',
+      step_4_t: 'பித்தளை மணிகள் & இயற்கை பாலிஷ்',
+      step_4_p: 'கோல்டன் தேக்கு, மகோகனி, டார்க் வால்நட் அல்லது வெள்ளை LED பாலிஷ் செய்து, அசல் பித்தளை மணிகளைப் பொருத்துகிறோம்.',
+      why_teak_t: '100% சுத்தமான தேக்கு மரம் ஏன் முக்கியம்?',
+      why_teak_p: 'கடைகளில் கிடைக்கும் பல மந்திரங்கள் பிளைவுட் அல்லது MDF-ஆல் செய்யப்படுகின்றன; குங்குமம், கற்பூரம், தீப எண்ணெய் மற்றும் ஈரத்துணி துடைப்பால் அவை விரைவில் வீங்கிவிடும். சுத்தமான தேக்கு கரையான் பிடிக்காது, ஈரப்பதத்தைத் தாங்கும், காலம் செல்லச் செல்ல இன்னும் அழகாகும்.',
+      ws_kicker: 'எங்கள் பட்டறை உள்ளே',
+      ws_title: 'பெதராவூரு தச்சர்களின் கைவேலை',
+      ws_sub: 'தெனாலி அருகே பெதராவூரு கிராமத்தில் உள்ள எங்கள் தச்சுப் பட்டறை மற்றும் தெனாலி தேக்கு மரக்கடை காட்சிகள். பெரிதாக்க படத்தைத் தொடவும்.',
+      ws_1_l: 'பெதராவூரு பட்டறை · கைச்செதுக்கல்',
+      ws_1_t: 'பெதராவூருவில் கையால் செதுக்கும் காட்சி',
+      ws_1_p: 'உள்ளூர் கிராம தச்சர்கள் சுத்தமான தேக்கு பலகைகளில் கோபுரம், தூண்கள் மற்றும் பாரம்பரிய அலங்காரங்களை கையால் செதுக்குகிறார்கள்.',
+      ws_2_l: 'தெனாலி உள்ளூர் வியாபாரிகள் · தேக்கு மரம்',
+      ws_2_t: 'தெனாலி மரக்கடையில் இருந்து 100% தேக்கு',
+      ws_2_p: 'பட்டறைக்கு கொண்டு வரும் முன் தெனாலி உள்ளூர் மர வியாபாரிகளிடம் ஒவ்வொரு பலகையையும் அளந்து சரிபார்க்கிறோம்.',
+      ws_3_l: 'நிறைவு வேலை · பித்தளை மணிகள் & பாலிஷ்',
+      ws_3_t: 'கை பாலிஷ் & பாரம்பரிய பித்தளை மணிகள்',
+      ws_3_p: 'வழங்குவதற்கு முன் ஒவ்வொரு மந்திரமும் கையால் பாலிஷ் செய்யப்பட்டு, பித்தளை மணிகள் மற்றும் கலசங்கள் பொருத்தப்படுகின்றன.',
+      about_kicker: 'எங்களைப் பற்றி',
+      about_sub: 'பெதராவூரு கிராமம், தெனாலி மண்டலம், குண்டூர் மாவட்டம், ஆந்திரப் பிரதேசம் — நேர்மையான கிராமிய தச்சு வேலை.',
+      about_story_t: 'தொழிற்சாலை அல்ல — பெதராவூரு தச்சர்களின் படைப்பு',
+      about_p1: 'தெனாலி அருகே உள்ள <strong>பெதராவூரு</strong> கிராமம் தலைமுறை தலைமுறையாக உறுதியான மரக் கதவுகள் மற்றும் பூஜை மந்திரங்களைச் செய்யும் திறமையான தச்சர்களுக்குப் பெயர் பெற்றது. தொழிற்சாலைகளில் அவசரமாக அல்லாமல் எங்கள் கிராமப் பட்டறையில் ஒவ்வொரு மந்திரத்தையும் அக்கறையுடன் உருவாக்குகிறோம்.',
+      about_p2: 'தேக்கு மரத்தை நேரடியாக <strong>தெனாலி உள்ளூர் வியாபாரிகளிடம்</strong> இருந்து வாங்குகிறோம். எங்கள் பட்டறையுடன் நேரடியாகத் தொடர்பு கொள்வதால் 100% சுத்தமான தேக்கு தரமும் உங்கள் பூஜை அறைக்கு ஏற்ற தனிப்பயன் அளவுகளும் கிடைக்கும்.',
+      fact_1_t: 'பட்டறை முகவரி',
+      fact_1_p: 'பெதராவூரு கிராமம், தெனாலி அருகே, குண்டூர் மாவட்டம், ஆந்திரப் பிரதேசம்.',
+      fact_2_t: 'மர உத்தரவாதம்',
+      fact_2_p: 'தெனாலி உள்ளூர் மர வியாபாரிகளிடம் பெற்ற 100% சுத்தமான தேக்கு மரம் — பிளைவுட் கிடையாது.',
+      fact_3_t: 'தனிப்பயன் அளவுகள் உண்டு',
+      fact_3_p: 'எங்கள் 17 வடிவங்களில் ஒன்றைத் தேர்ந்தெடுக்கலாம் அல்லது உங்கள் இடத்திற்கு ஏற்ற அகலம், உயரம், இழுப்பறை, LED மாற்றிக் கொள்ளலாம்.',
+      order_kicker: 'பெதராவூருவில் இருந்து நேரடியாக',
+      order_title: 'தனிப்பயன் ஆர்டர் & விலை விசாரணை',
+      order_sub: 'உங்களுக்கு விருப்பமான அளவு மற்றும் நிறத்தைத் தேர்வு செய்யுங்கள். நீங்கள் சேமித்த மந்திரங்கள் தானாக இணைக்கப்பட்டு வாட்ஸ்அப் செய்தியாகத் தயாராகும்.',
+      lbl_size: 'விரும்பும் அளவு',
+      lbl_finish: 'தேக்கு பாலிஷ் நிறம்',
+      lbl_dims: 'உங்கள் பூஜை இடத்தின் அளவு (விருப்பம்)',
+      lbl_city: 'விநியோக ஊர் / நகரம்',
+      lbl_notes: 'சிறப்பு கோரிக்கைகள் (மணிகள், இழுப்பறை, செதுக்கல், LED)',
+      opt_grand: 'பெரிய / உயரமான மந்திரம்',
+      opt_medium: 'நடுத்தர அளவு மந்திரம்',
+      opt_compact: 'சிறிய / காம்பாக்ட் மந்திரம்',
+      opt_custom: 'தனிப்பயன் அளவுகள்',
+      fin_golden: 'கோல்டன் தேக்கு (இயற்கை பாலிஷ்)',
+      fin_mahogany: 'டீப் மகோகனி',
+      fin_walnut: 'டார்க் ரோஸ்வுட் / வால்நட்',
+      fin_white: 'ஐவரி & வெள்ளை LED',
+      ph_dims: 'எ.கா: 3 அடி அகலம் x 5 அடி உயரம்',
+      ph_city: 'எ.கா: சென்னை, தெனாலி, விஜயவாடா',
+      ph_notes: 'எ.கா: ஆரத்தி தட்டு, ஓம் & ஸ்வஸ்திக் மணி கதவுகள், LED விளக்கு...',
+      shortlist_head: 'நீங்கள் சேமித்த மந்திரங்கள்',
+      shortlist_empty_form: 'இன்னும் மந்திரங்கள் சேமிக்கப்படவில்லை — மேலே உள்ள வடிவங்களில் "சேமிக்கவும்" என்பதைத் தொடவும்.',
+      btn_copy_wa: 'வாட்ஸ்அப் செய்தியை நகலெடு',
+      copied_msg: 'வாட்ஸ்அப் செய்தி நகலெடுக்கப்பட்டது. வாட்ஸ்அப்பில் ஒட்டி அனுப்பவும்.',
+      footer_sub: '100% சுத்தமான தேக்கு மரம் · தெனாலி அருகே பெதராவூருவில் கைவேலை · தெனாலி உள்ளூர் மரக்கடை தேக்கு',
+      drawer_title: 'நீங்கள் சேமித்தவை',
+      drawer_empty: 'நீங்கள் இன்னும் எந்த மந்திரத்தையும் சேமிக்கவில்லை. பிடித்த வடிவங்களில் "சேமிக்கவும்" என்பதைத் தொடவும்.',
+      drawer_use: 'ஆர்டரில் பயன்படுத்தவும்',
+      drawer_clear: 'பட்டியலை அழிக்கவும்',
+      hero_meta_suffix: '100% சுத்தமான தேக்கு'
+    }
+  };
+
+  const FINISH_LABELS = {
+    'Golden Teak': { en: 'Golden Teak', te: 'గోల్డెన్ టేకు', ta: 'கோல்டன் தேக்கு' },
+    'Deep Mahogany': { en: 'Deep Mahogany', te: 'డీప్ మహోగని', ta: 'டீப் மகோகனி' },
+    'Dark Rosewood & Walnut': { en: 'Dark Rosewood & Walnut', te: 'డార్క్ రోజ్‌వుడ్ & వాల్‌నట్', ta: 'டார்க் ரோஸ்வுட் & வால்நட்' },
+    'Ivory & White LED': { en: 'Ivory & White LED', te: 'ఐవరీ & వైట్ LED', ta: 'ஐவரி & வெள்ளை LED' }
+  };
+
+  const RAW = Array.isArray(window.MANDIR_DATA) ? window.MANDIR_DATA : [];
+  const DATA = RAW.map(m => ({
+    id: String(m.id),
+    num: m.id,
+    title: m.title || 'Solid Teak Pooja Mandir',
+    size: m.size || '',
+    design: m.design || '',
+    finish: m.finish || '',
+    doors: m.doors || '',
+    desc: m.note || m.desc || '',
+    tags: Array.isArray(m.tags) ? m.tags : [],
+    images: (m.photos || m.images || []).map(p => ({
+      src: p.img || p.src,
+      label: p.label || 'View',
+      type: p.is_real ? 'real' : 'studio'
+    }))
+  })).filter(m => m.images.length > 0);
+
+  const CATEGORIES = [
+    { id: 'all', key: 'cat_all', match: () => true },
+    { id: 'grand', key: 'cat_grand', match: m => m.tags.includes('grand') || m.size === 'Grand / Tall Temple' },
+    { id: 'medium', key: 'cat_medium', match: m => m.tags.includes('medium') || m.size === 'Medium Floor-Standing' },
+    { id: 'compact', key: 'cat_compact', match: m => m.tags.includes('compact') || m.size === 'Compact / Minimal' },
+    { id: 'gopuram', key: 'cat_gopuram', match: m => m.tags.includes('gopuram') || m.design.includes('Gopuram') },
+    { id: 'arch', key: 'cat_arch', match: m => m.tags.includes('open_arch') || m.design.includes('Arch') },
+    { id: 'bells', key: 'cat_bells', match: m => m.tags.includes('doors') || m.design.includes('Bell') },
+    { id: 'jaali', key: 'cat_jaali', match: m => m.tags.includes('glass_jaali') || m.design.includes('Jaali') || m.design.includes('Glass') },
+    { id: 'white', key: 'cat_white', match: m => m.tags.includes('white_led') || m.finish.includes('White') }
+  ].filter(c => DATA.some(c.match));
+
+  const state = {
+    lang: localStorage.getItem('tpm_lang_v1') || 'en',
+    category: 'all',
+    finish: 'all',
+    query: '',
+    mode: 'swipe',
+    cardIndex: 0,
+    angleIndex: {},
+    saved: new Set(JSON.parse(localStorage.getItem('tpm_saved_v2') || '[]')),
+    heroIndex: 0,
+    lbImages: [],
+    lbIndex: 0
+  };
+  if (!I18N[state.lang]) state.lang = 'en';
+
+  function t(key) {
+    return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+  }
+
+  function finishLabel(fin) {
+    return (FINISH_LABELS[fin] && FINISH_LABELS[fin][state.lang]) || fin;
+  }
+
+  function applyStaticTranslations() {
+    document.documentElement.lang = state.lang;
+    document.getElementById('langSelect').value = state.lang;
+    document.querySelectorAll('.mobile-lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.lang === state.lang);
+    });
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      el.textContent = t(el.dataset.i18n);
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      el.innerHTML = t(el.dataset.i18nHtml);
+    });
+    document.getElementById('searchInput').placeholder = t('search_ph');
+    document.getElementById('orderDims').placeholder = t('ph_dims');
+    document.getElementById('orderCity').placeholder = t('ph_city');
+    document.getElementById('orderNotes').placeholder = t('ph_notes');
+    document.getElementById('lbPrevBtn').innerHTML = '&larr; ' + t('prev_btn');
+    document.getElementById('lbNextBtn').innerHTML = t('next_btn') + ' &rarr;';
+  }
+
+  function setLanguage(lang) {
+    if (!I18N[lang]) return;
+    state.lang = lang;
+    localStorage.setItem('tpm_lang_v1', lang);
+    applyStaticTranslations();
+    renderHero();
+    renderAll();
+  }
+
+  function persistSaved() {
+    localStorage.setItem('tpm_saved_v2', JSON.stringify(Array.from(state.saved)));
+  }
+
+  function getFiltered() {
+    const cat = CATEGORIES.find(c => c.id === state.category) || CATEGORIES[0];
+    const q = state.query.trim().toLowerCase();
+    return DATA.filter(m => {
+      if (cat && !cat.match(m)) return false;
+      if (state.finish !== 'all' && m.finish !== state.finish) return false;
+      if (q) {
+        const hay = [m.title, m.desc, m.size, m.design, m.finish, ...(m.tags || [])].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function getCategoryBase() {
+    const cat = CATEGORIES.find(c => c.id === state.category) || CATEGORIES[0];
+    const q = state.query.trim().toLowerCase();
+    return DATA.filter(m => {
+      if (cat && !cat.match(m)) return false;
+      if (q) {
+        const hay = [m.title, m.desc, m.size, m.design, m.finish, ...(m.tags || [])].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function getAngleIdx(mandir) {
+    const idx = state.angleIndex[mandir.id] || 0;
+    return Math.max(0, Math.min(idx, mandir.images.length - 1));
+  }
+
+  /* ================= HERO SHOWCASE ================= */
+  const heroItems = DATA.slice(0, 5);
+  function renderHero() {
+    if (!heroItems.length) return;
+    const item = heroItems[state.heroIndex % heroItems.length];
+    document.getElementById('heroImg').src = item.images[0].src;
+    document.getElementById('heroImg').alt = item.title;
+    document.getElementById('heroTitle').textContent = item.title;
+    document.getElementById('heroMeta').textContent = item.size + ' · ' + t('hero_meta_suffix');
+
+    const dots = document.getElementById('heroDots');
+    dots.innerHTML = heroItems.map((_, i) =>
+      '<button type="button" class="hero-dot ' + (i === state.heroIndex ? 'active' : '') + '" data-hidx="' + i + '" aria-label="Featured mandir ' + (i + 1) + '"></button>'
+    ).join('');
+    dots.querySelectorAll('.hero-dot').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.heroIndex = Number(btn.dataset.hidx);
+        renderHero();
+      });
+    });
+  }
+
+  document.getElementById('heroPhotoWrap').addEventListener('click', () => {
+    const item = heroItems[state.heroIndex % heroItems.length];
+    if (item) openLightbox(item.images.map(im => ({ src: im.src, title: item.title + ' — ' + im.label })), 0);
+  });
+
+  setInterval(() => {
+    if (heroItems.length > 1) {
+      state.heroIndex = (state.heroIndex + 1) % heroItems.length;
+      renderHero();
+    }
+  }, 5500);
+
+  /* ================= FILTERS ================= */
+  function renderFilters() {
+    const catEl = document.getElementById('categoryChips');
+    catEl.innerHTML = CATEGORIES.map(c => {
+      const count = DATA.filter(c.match).length;
+      return '<button type="button" class="cat-chip ' + (state.category === c.id ? 'active' : '') + '" data-cat="' + c.id + '">' +
+        '<span>' + t(c.key) + '</span><span class="n">' + count + '</span></button>';
+    }).join('');
+
+    catEl.querySelectorAll('.cat-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.category = btn.dataset.cat;
+        state.finish = 'all';
+        state.cardIndex = 0;
+        renderAll();
+      });
+    });
+
+    const base = getCategoryBase();
+    const finishCounts = {};
+    base.forEach(m => {
+      if (m.finish) finishCounts[m.finish] = (finishCounts[m.finish] || 0) + 1;
+    });
+    const finishes = Object.keys(finishCounts);
+    if (state.finish !== 'all' && !finishCounts[state.finish]) {
+      state.finish = 'all';
+    }
+
+    const finEl = document.getElementById('finishChips');
+    finEl.innerHTML = '<button type="button" class="finish-chip ' + (state.finish === 'all' ? 'active' : '') + '" data-fin="all">' + t('all_finishes') + ' (' + base.length + ')</button>' +
+      finishes.map(f => '<button type="button" class="finish-chip ' + (state.finish === f ? 'active' : '') + '" data-fin="' + f.replace(/"/g, '&quot;') + '">' + finishLabel(f) + ' (' + finishCounts[f] + ')</button>').join('');
+
+    finEl.querySelectorAll('.finish-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.finish = btn.dataset.fin;
+        state.cardIndex = 0;
+        renderAll();
+      });
+    });
+  }
+
+  /* ================= SWIPE VIEW ================= */
+  function renderSwipe(list) {
+    const container = document.getElementById('swipeView');
+    if (!list.length) {
+      container.innerHTML = '<div class="empty-state">' + t('empty_search') + '</div>';
+      return;
+    }
+
+    if (state.cardIndex >= list.length) state.cardIndex = 0;
+    if (state.cardIndex < 0) state.cardIndex = list.length - 1;
+
+    const m = list[state.cardIndex];
+    const aIdx = getAngleIdx(m);
+    const imgObj = m.images[aIdx];
+    const isSaved = state.saved.has(m.id);
+
+    const hasReal = m.images.some(im => im.type === 'real');
+    const hasStudio = m.images.some(im => im.type === 'studio');
+    const toggleText = imgObj.type === 'studio' ? t('switch_real') : t('switch_room');
+
+    container.innerHTML =
+      '<article class="swipe-card" id="activeSwipeCard">' +
+        '<div class="swipe-stage" id="swipeStage">' +
+          '<img src="' + imgObj.src + '" alt="' + m.title + ' — ' + imgObj.label + '" />' +
+          '<span class="stage-counter">' + (aIdx + 1) + ' / ' + m.images.length + ' · ' + imgObj.label + '</span>' +
+          (m.images.length > 1
+            ? '<button type="button" class="angle-nav-btn prev" id="anglePrevBtn" aria-label="Previous angle">&lsaquo;</button>' +
+              '<button type="button" class="angle-nav-btn next" id="angleNextBtn" aria-label="Next angle">&rsaquo;</button>'
+            : '') +
+          (hasReal && hasStudio
+            ? '<button type="button" class="stage-type-btn" id="toggleRealBtn">' + toggleText + '</button>'
+            : '') +
+        '</div>' +
+        (m.images.length > 1
+          ? '<div class="thumb-strip">' + m.images.map((im, i) =>
+              '<button type="button" class="thumb-btn ' + (i === aIdx ? 'active' : '') + '" data-aidx="' + i + '" aria-label="View angle ' + (i + 1) + '">' +
+                '<img src="' + im.src + '" alt="" />' +
+              '</button>'
+            ).join('') + '</div>'
+          : '') +
+        '<div class="swipe-body">' +
+          '<div class="swipe-title-row">' +
+            '<h3>' + m.title + '</h3>' +
+            '<span class="item-code">#' + String(m.num).padStart(2, '0') + '</span>' +
+          '</div>' +
+          '<p class="swipe-desc">' + m.desc + '</p>' +
+          '<div class="spec-tags">' +
+            '<span class="spec-tag teak">' + t('badge_teak') + '</span>' +
+            '<span class="spec-tag">' + m.size + '</span>' +
+            '<span class="spec-tag">' + finishLabel(m.finish) + '</span>' +
+            '<span class="spec-tag">' + m.design + '</span>' +
+          '</div>' +
+          '<div class="card-action-row">' +
+            '<button type="button" class="btn btn-save ' + (isSaved ? 'saved' : '') + '" id="swipeSaveBtn">' +
+              (isSaved ? t('saved_btn') : t('save_btn')) +
+            '</button>' +
+            '<button type="button" class="btn btn-primary" id="swipeOrderBtn">' + t('ask_price') + '</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>' +
+      '<div class="deck-pager">' +
+        '<button type="button" class="pager-btn" id="prevCardBtn">&larr; ' + t('prev_btn') + '</button>' +
+        '<span class="pager-status">' + (state.cardIndex + 1) + ' ' + t('of_word') + ' ' + list.length + '</span>' +
+        '<button type="button" class="pager-btn" id="nextCardBtn">' + t('next_btn') + ' &rarr;</button>' +
+      '</div>' +
+      '<p class="swipe-hint">' + t('swipe_hint') + '</p>';
+
+    const prevA = document.getElementById('anglePrevBtn');
+    const nextA = document.getElementById('angleNextBtn');
+    if (prevA) prevA.addEventListener('click', e => {
+      e.stopPropagation();
+      state.angleIndex[m.id] = (aIdx - 1 + m.images.length) % m.images.length;
+      renderSwipe(list);
+    });
+    if (nextA) nextA.addEventListener('click', e => {
+      e.stopPropagation();
+      state.angleIndex[m.id] = (aIdx + 1) % m.images.length;
+      renderSwipe(list);
+    });
+
+    const toggleReal = document.getElementById('toggleRealBtn');
+    if (toggleReal) toggleReal.addEventListener('click', e => {
+      e.stopPropagation();
+      const targetType = imgObj.type === 'studio' ? 'real' : 'studio';
+      const found = m.images.findIndex(im => im.type === targetType);
+      if (found >= 0) {
+        state.angleIndex[m.id] = found;
+        renderSwipe(list);
+      }
+    });
+
+    container.querySelectorAll('.thumb-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.angleIndex[m.id] = Number(btn.dataset.aidx);
+        renderSwipe(list);
+      });
+    });
+
+    document.getElementById('swipeStage').addEventListener('click', () => {
+      openLightbox(m.images.map(im => ({ src: im.src, title: m.title + ' — ' + im.label })), aIdx);
+    });
+
+    document.getElementById('swipeSaveBtn').addEventListener('click', () => {
+      toggleSave(m.id);
+      renderAll();
+    });
+
+    document.getElementById('swipeOrderBtn').addEventListener('click', () => {
+      if (!state.saved.has(m.id)) {
+        state.saved.add(m.id);
+        persistSaved();
+        renderSavedUI();
+      }
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('prevCardBtn').addEventListener('click', () => {
+      state.cardIndex = (state.cardIndex - 1 + list.length) % list.length;
+      renderSwipe(list);
+    });
+    document.getElementById('nextCardBtn').addEventListener('click', () => {
+      state.cardIndex = (state.cardIndex + 1) % list.length;
+      renderSwipe(list);
+    });
+
+    const card = document.getElementById('activeSwipeCard');
+    let startX = 0, startY = 0, dx = 0, tracking = false;
+    card.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1) return;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      dx = 0;
+      tracking = true;
+    }, { passive: true });
+    card.addEventListener('touchmove', e => {
+      if (!tracking) return;
+      const moveX = e.touches[0].clientX - startX;
+      const moveY = e.touches[0].clientY - startY;
+      if (Math.abs(moveY) > Math.abs(moveX) && Math.abs(moveX) < 15) {
+        tracking = false;
+        return;
+      }
+      dx = moveX;
+      card.style.transform = 'translateX(' + (dx * 0.25) + 'px)';
+    }, { passive: true });
+    card.addEventListener('touchend', () => {
+      card.style.transform = '';
+      if (!tracking) return;
+      tracking = false;
+      if (dx < -55) {
+        state.cardIndex = (state.cardIndex + 1) % list.length;
+        renderSwipe(list);
+      } else if (dx > 55) {
+        state.cardIndex = (state.cardIndex - 1 + list.length) % list.length;
+        renderSwipe(list);
+      }
+    });
+  }
+
+  /* ================= GRID VIEW ================= */
+  function renderGrid(list) {
+    const grid = document.getElementById('gridView');
+    if (!list.length) {
+      grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">' + t('empty_search') + '</div>';
+      return;
+    }
+
+    grid.innerHTML = list.map((m, idx) => {
+      const isSaved = state.saved.has(m.id);
+      return '<article class="grid-card">' +
+        '<div class="grid-img-box" data-gidx="' + idx + '">' +
+          '<img src="' + m.images[0].src + '" alt="' + m.title + '" loading="lazy" />' +
+          '<span class="grid-angle-pill">' + m.images.length + ' ' + t('photos_word') + '</span>' +
+          '<button type="button" class="grid-heart ' + (isSaved ? 'saved' : '') + '" data-saveid="' + m.id + '" aria-label="Save ' + m.title + '">' +
+            (isSaved ? '&#9829;' : '&#9825;') +
+          '</button>' +
+        '</div>' +
+        '<div class="grid-info">' +
+          '<h3>' + m.title + '</h3>' +
+          '<div class="grid-meta">' + m.size + ' · ' + finishLabel(m.finish) + '</div>' +
+          '<button type="button" class="grid-open-btn" data-openidx="' + idx + '">' + t('view_angles') + ' &rarr;</button>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+
+    grid.querySelectorAll('.grid-heart').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        toggleSave(btn.dataset.saveid);
+        renderAll();
+      });
+    });
+
+    grid.querySelectorAll('.grid-img-box, .grid-open-btn').forEach(el => {
+      el.addEventListener('click', () => {
+        const idx = Number(el.dataset.gidx ?? el.dataset.openidx);
+        state.cardIndex = idx;
+        state.mode = 'swipe';
+        updateModeUI();
+        renderAll();
+        document.getElementById('mandhirs').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  }
+
+  /* ================= SAVED / SHORTLIST ================= */
+  function toggleSave(id) {
+    if (state.saved.has(id)) state.saved.delete(id);
+    else state.saved.add(id);
+    persistSaved();
+  }
+
+  function renderSavedUI() {
+    const count = state.saved.size;
+    document.getElementById('headerSavedCount').textContent = count;
+    const bCount = document.getElementById('bottomSavedCount');
+    bCount.textContent = count;
+    bCount.classList.toggle('show', count > 0);
+
+    const savedItems = DATA.filter(m => state.saved.has(m.id));
+    document.getElementById('formSavedHeading').textContent = t('shortlist_head') + ' (' + count + ')';
+    const formChips = document.getElementById('formSavedChips');
+    if (!savedItems.length) {
+      formChips.innerHTML = '<span style="font-size:13px;color:var(--text-muted);">' + t('shortlist_empty_form') + '</span>';
+    } else {
+      formChips.innerHTML = savedItems.map(m =>
+        '<span class="saved-pill">#' + String(m.num).padStart(2, '0') + ' ' + m.title +
+        ' <button type="button" data-rm="' + m.id + '" aria-label="Remove">&times;</button></span>'
+      ).join('');
+      formChips.querySelectorAll('button[data-rm]').forEach(b => {
+        b.addEventListener('click', () => {
+          state.saved.delete(b.dataset.rm);
+          persistSaved();
+          renderAll();
+        });
+      });
+    }
+
+    const drawerBody = document.getElementById('drawerBody');
+    if (!savedItems.length) {
+      drawerBody.innerHTML = '<div class="empty-state">' + t('drawer_empty') + '</div>';
+    } else {
+      drawerBody.innerHTML = savedItems.map(m =>
+        '<div class="drawer-item">' +
+          '<img src="' + m.images[0].src + '" alt="' + m.title + '" />' +
+          '<div class="drawer-item-info">' +
+            '<strong>' + m.title + '</strong>' +
+            '<span>' + m.size + ' · ' + finishLabel(m.finish) + '</span>' +
+          '</div>' +
+          '<button type="button" class="icon-close" data-drm="' + m.id + '" aria-label="Remove">&times;</button>' +
+        '</div>'
+      ).join('');
+      drawerBody.querySelectorAll('button[data-drm]').forEach(b => {
+        b.addEventListener('click', () => {
+          state.saved.delete(b.dataset.drm);
+          persistSaved();
+          renderAll();
+        });
+      });
+    }
+  }
+
+  /* ================= MODE & MASTER RENDER ================= */
+  function updateModeUI() {
+    document.getElementById('modeSwipeBtn').classList.toggle('active', state.mode === 'swipe');
+    document.getElementById('modeGridBtn').classList.toggle('active', state.mode === 'grid');
+    document.getElementById('swipeView').style.display = state.mode === 'swipe' ? 'block' : 'none';
+    document.getElementById('gridView').style.display = state.mode === 'grid' ? 'grid' : 'none';
+  }
+
+  function renderAll() {
+    renderFilters();
+    const list = getFiltered();
+    const totalAngles = list.reduce((acc, m) => acc + m.images.length, 0);
+    document.getElementById('resultsMeta').textContent = list.length + ' ' + t('designs_word') + ' · ' + totalAngles + ' ' + t('photos_word');
+    updateModeUI();
+    renderSwipe(list);
+    renderGrid(list);
+    renderSavedUI();
+  }
+
+  /* ================= LIGHTBOX ================= */
+  function openLightbox(images, startIndex) {
+    state.lbImages = images;
+    state.lbIndex = startIndex || 0;
+    updateLightbox();
+    document.getElementById('lightbox').classList.add('open');
+  }
+
+  function updateLightbox() {
+    const item = state.lbImages[state.lbIndex];
+    if (!item) return;
+    document.getElementById('lightboxImg').src = item.src;
+    document.getElementById('lightboxImg').alt = item.title;
+    document.getElementById('lightboxTitle').textContent = item.title + (state.lbImages.length > 1 ? ' (' + (state.lbIndex + 1) + '/' + state.lbImages.length + ')' : '');
+    document.getElementById('lightboxControls').style.display = state.lbImages.length > 1 ? 'flex' : 'none';
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+
+  document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+  document.getElementById('lightbox').addEventListener('click', e => {
+    if (e.target.id === 'lightbox') closeLightbox();
+  });
+  document.getElementById('lbPrevBtn').addEventListener('click', () => {
+    state.lbIndex = (state.lbIndex - 1 + state.lbImages.length) % state.lbImages.length;
+    updateLightbox();
+  });
+  document.getElementById('lbNextBtn').addEventListener('click', () => {
+    state.lbIndex = (state.lbIndex + 1) % state.lbImages.length;
+    updateLightbox();
+  });
+
+  document.querySelectorAll('.workshop-img').forEach(img => {
+    img.addEventListener('click', () => {
+      const capKey = img.dataset.i18nCap;
+      openLightbox([{ src: img.getAttribute('src'), title: capKey ? t(capKey) : img.alt }], 0);
+    });
+  });
+
+  /* ================= EVENTS ================= */
+  document.getElementById('langSelect').addEventListener('change', e => setLanguage(e.target.value));
+  document.querySelectorAll('.mobile-lang-btn').forEach(btn => {
+    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+  });
+
+  const mobileMenu = document.getElementById('mobileMenu');
+  const menuToggleBtn = document.getElementById('menuToggleBtn');
+  menuToggleBtn.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    menuToggleBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      menuToggleBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  function openDrawer() {
+    document.getElementById('drawerBackdrop').classList.add('open');
+    document.getElementById('shortlistDrawer').classList.add('open');
+  }
+  function closeDrawer() {
+    document.getElementById('drawerBackdrop').classList.remove('open');
+    document.getElementById('shortlistDrawer').classList.remove('open');
+  }
+  document.getElementById('openShortlistBtn').addEventListener('click', openDrawer);
+  document.getElementById('bottomSavedBtn').addEventListener('click', openDrawer);
+  document.getElementById('closeDrawerBtn').addEventListener('click', closeDrawer);
+  document.getElementById('drawerBackdrop').addEventListener('click', closeDrawer);
+  document.getElementById('drawerGoOrderBtn').addEventListener('click', closeDrawer);
+  document.getElementById('drawerClearBtn').addEventListener('click', () => {
+    state.saved.clear();
+    persistSaved();
+    renderAll();
+  });
+
+  document.getElementById('modeSwipeBtn').addEventListener('click', () => { state.mode = 'swipe'; renderAll(); });
+  document.getElementById('modeGridBtn').addEventListener('click', () => { state.mode = 'grid'; renderAll(); });
+  document.getElementById('searchInput').addEventListener('input', e => {
+    state.query = e.target.value;
+    state.cardIndex = 0;
+    renderAll();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (document.getElementById('lightbox').classList.contains('open')) {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight' && state.lbImages.length > 1) {
+        state.lbIndex = (state.lbIndex + 1) % state.lbImages.length;
+        updateLightbox();
+      }
+      if (e.key === 'ArrowLeft' && state.lbImages.length > 1) {
+        state.lbIndex = (state.lbIndex - 1 + state.lbImages.length) % state.lbImages.length;
+        updateLightbox();
+      }
+      return;
+    }
+    if (e.target.matches('input, textarea, select')) return;
+    if (state.mode === 'swipe') {
+      const list = getFiltered();
+      if (!list.length) return;
+      if (e.key === 'ArrowRight') {
+        state.cardIndex = (state.cardIndex + 1) % list.length;
+        renderSwipe(list);
+      } else if (e.key === 'ArrowLeft') {
+        state.cardIndex = (state.cardIndex - 1 + list.length) % list.length;
+        renderSwipe(list);
+      }
+    }
+  });
+
+  document.getElementById('inquiryForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const savedNames = DATA.filter(m => state.saved.has(m.id)).map(m => '#' + String(m.num).padStart(2, '0') + ' ' + m.title);
+    const lines = [
+      'Namaste TenaliPoojaMandhiralu.com,',
+      'I would like a quote for a 100% Pure Teak Wood Pooja Mandhiram (Pedharavuru handcrafted):',
+      '- Size: ' + document.getElementById('orderSize').value,
+      '- Finish: ' + document.getElementById('orderFinish').value
+    ];
+    const dims = document.getElementById('orderDims').value.trim();
+    const city = document.getElementById('orderCity').value.trim();
+    const notes = document.getElementById('orderNotes').value.trim();
+    if (dims) lines.push('- Dimensions: ' + dims);
+    if (city) lines.push('- Delivery Location: ' + city);
+    if (savedNames.length) lines.push('- Shortlisted Designs: ' + savedNames.join(', '));
+    if (notes) lines.push('- Notes: ' + notes);
+
+    const msg = lines.join('\n');
+    const fb = document.getElementById('copyFeedback');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(msg).then(() => {
+        fb.textContent = t('copied_msg');
+      }).catch(() => {
+        fb.textContent = msg;
+      });
+    } else {
+      fb.textContent = msg;
+    }
+  });
+
+  const sections = ['home', 'mandhirs', 'craft', 'workshop', 'about', 'contact'];
+  window.addEventListener('scroll', () => {
+    let current = 'home';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 110) current = id;
+    });
+    document.querySelectorAll('.nav-link, .m-nav-link, .b-nav-link').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive: true });
+
+  applyStaticTranslations();
+  renderHero();
+  renderAll();
+})();
+</script>
+</body>
+</html>
